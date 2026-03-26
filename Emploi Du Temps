@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Emploi Du Temps</title>
+       
+    </head>
+    <body><p ali
+       <p align="center"> <img src="logo.jfif"</p>
+        <h4><b><u> <p align ="right">Anée Universitaire 2025-2026</b></u></p></h4>     
+         <h3><p align="center">Emploi Du Temps « Provisoire » — IAIL- S2</P></h3>
+        <table border ="1">  
+        <tr>
+              <th  bgcolor = "lightgray"width="14%"></th>
+              <th  bgcolor = "lightgray"width="14%"><b>9h A 10h30</b></th>
+              <th  bgcolor = "lightgray" width="14%"><b>10h30 A 12h</b></th>
+              <th  bgcolor = "lightgray" width="14%"><b>12h15 A 13h45</b></th>
+              <th  bgcolor = "lightgray" width="14%"><b>13h45 A 15h15</b></th>
+              <th  bgcolor = "lightgray"  width="14%"><b>15h30 A 17h</b></th>
+             <th  bgcolor = "lightgray" width="14%"><b>17h A 18h30</b></th>
+            </tr>   
+            <tr>
+                <td bgcolor = "lightgray"><b>Lundi</b></td>
+                <td > Programmation Phyton 2<br>Cours-AmphiA</td>
+                <td > Algorithme et Programmation C2<br>Cours-AmphiA</td>
+                <td ></td>
+                <td > Agorithmes et Programmation C2<br> <font color = "red">Td/Tp Grp1 – Salle P2</font></td>
+                <td > Programmation Phython 2 <br><font color = "red">Td/Tp Grp 3- Salle P2</font></td>
+                <td>Programmation Phython 2 <font color = "red">Td/Tp Grp 2- Salle P2</font></td>
+            </tr>
+            <tr>
+                <td  bgcolor = "lightgray"> <b>Mardi</b></td>
+                <td >Programmation Phyton2<font color = "red">Td/Tp Grp1-salle P2</font></td>
+                <td ></td>
+                <td >Digital skills et inteligence Artificielle<br>Cours – Amphi A</td>
+                <td >Digital skills et inteligence Artificielle<br>Td/Tp - Amphi A</td>
+                <td  ></td>
+                <td ></td>
+            </tr>
+            <tr>
+                <td  bgcolor = "lightgray"><b>Mercredi</b></td>
+                <td ></td>
+                <td  ></td>
+                <td ></td>
+                <td  >Algorithme <br> Programmation C <br><font color = "red">Td/Tp Grp2 – Salle P2</font></td>
+                <td >Algèbre 2 TD <br>– Amphi A</td>
+                <td  >Analyse 2 TD – Amphi A</td>
+            </tr>
+            <tr>
+                <td  bgcolor = "lightgray"><b>Jeudi</b></td>
+                <td>Traitment<br> Du Signal Cours <br>– Amphi A</td>
+                <td >Traitment <br>Du Signal TD - Amphi A</td>
+                <td ></td>
+                <td></td>
+                <td ></td>
+                <td ></td>
+
+            </tr>
+            <tr>
+                <td  bgcolor = "lightgray"><b>Vendredi</b></td>
+                <td>Algebre <br>Cours<br> – Amphi C</td>
+                <td>Analyse <br>Cours <br>– Amphi C</td>
+                <td></td>
+                <t></td>
+                <td></td>
+                <td></td>
+                <td ></td>
+            </tr>
+            <tr>
+                <td  bgcolor = "lightgray"><b>Samedi</b></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>programmation <br>Web 1 <br><font color  = "red">Td/Tp G2– Salle P2</font></td>
+                <td>Programmation<br> Web 1<br>Cours – Salle P1</td>
+                <td>programmation <br>Web 1 <br><font color = "red">Td/Tp G1– Salle P2</font></td>
+            </tr> 
+        </table>
+    </body>
+</html>
